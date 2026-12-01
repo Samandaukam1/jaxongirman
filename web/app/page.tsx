@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AppleLogo, GooglePlayLogo } from "./_brand/StoreLogos";
 import { AppPromo } from "./_home/AppPromo";
 import { HomeMotion } from "./_home/HomeMotion";
+import { MobileDownloadButton } from "./_home/MobileDownloadButton";
 import {
   SlideAuto, SlideCorporate, SlideEditorial, SlideGlass, SlideMozaika, SlideNaqsh, SlideSoft, SlideSpektr,
 } from "./_home/Slides";
@@ -80,11 +81,12 @@ export default function HomePage() {
           </p>
 
           <div className="lp-actions">
-            <Link className="lp-btn lp-btn-primary" href="/taqdimot">
+            <Link className="lp-btn lp-btn-primary lp-desktop-only" href="/taqdimot">
               <span>Taqdimot qilish</span>
               <span className="lp-btn-arrow" aria-hidden>→</span>
             </Link>
-            <Link className="lp-btn lp-btn-glass" href="/oyingoh">O‘yingohni ochish</Link>
+            <MobileDownloadButton />
+            <Link className="lp-btn lp-btn-glass lp-desktop-only" href="/oyingoh">O‘yingohni ochish</Link>
             <Link className="lp-btn lp-btn-glass" href="/tarif">Tarif olish</Link>
           </div>
           <p className="lp-gift">
@@ -309,7 +311,7 @@ export default function HomePage() {
                 <GooglePlayLogo />
                 <span><small>Yuklab oling</small>Google Play</span>
               </a>
-              <Link className="lp-btn lp-btn-light" href="/taqdimot">
+              <Link className="lp-btn lp-btn-light lp-desktop-only" href="/taqdimot">
                 <span>Taqdimot qilish</span>
                 <span className="lp-btn-arrow" aria-hidden>→</span>
               </Link>

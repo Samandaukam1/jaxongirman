@@ -86,6 +86,7 @@
   display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 40px;
   animation: lp-fade-up 1s cubic-bezier(.2,.7,.2,1) .6s both;
 }
+.lp-mobile-only { display: none !important; }
 .lp-btn {
   position: relative; overflow: hidden;
   display: inline-flex; align-items: center; justify-content: center; gap: 14px;
@@ -547,8 +548,14 @@
 }
 @media (max-width: 720px) {
   .lp-hero { padding-top: 130px; }
+  .lp-desktop-only { display: none !important; }
+  .lp-mobile-only { display: inline-flex !important; }
   .lp-btn { height: 58px; font-size: 16px; }
-  .lp-btn-primary { min-width: 0; width: 100%; }
+  .lp-btn-primary { min-width: 0; width: 100%; padding: 0 18px; justify-content: center; gap: 10px; }
+  .lp-btn-primary svg { width: 20px; height: 20px; flex: none; }
+  .lp-btn-apple { display: inline-flex; align-items: center; }
+  .lp-btn-apple svg { width: 24px; height: 24px; }
+  .lp-btn-store-pair { display: inline-flex; align-items: center; gap: 6px; }
   .lp-btn-glass { flex: 1; padding: 0 18px; }
   .lp-stage-wrap { height: 62vw; margin-top: 48px; }
   .lp-stage-main { left: 6%; width: 88%; }

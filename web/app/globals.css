@@ -315,14 +315,12 @@ a { color: inherit; text-decoration: none; }
   .header-account { height: 42px; padding: 0 14px; font-size: 13.5px; }
   .header-cta { margin-left: 8px; }
 }
-@media (max-width: 420px) { .header-cta { display: none; } }
+@media (max-width: 720px) { .header-cta { display: none; } }
 /* Both pills hold one line: a button broken in two is taller than the bar. */
 .header-account, .header-cta { flex: none; white-space: nowrap; }
-/* A big phone has room for the call to action but not beside the name as well,
-   which pushed the button past the bar's edge, and the smallest phones have no
-   room for the name beside the account link. There the name gives way to the
-   logo, and stays in the link for screen readers. */
-@media (max-width: 355px), (min-width: 421px) and (max-width: 560px) {
+/* The smallest phones have no room for the brand name beside the account link.
+   There the name gives way to the logo, and stays in the link for screen readers. */
+@media (max-width: 355px) {
   .site-header-bar { gap: 12px; }
   .site-header .brand-name {
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
